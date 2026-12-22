@@ -1,0 +1,4 @@
+﻿Save your GoSkywave logo image in this folder as: logo.png
+
+The website header and footer will automatically use assets/logo.png when present.
+Recommended: transparent PNG, around 256x256 or wider.

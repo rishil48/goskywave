@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GoSkywave - Professional IT company offering projects, internship training, and remote technology solutions. Founded by Rishil Shah.">
+  <meta name="keywords" content="GoSkywave, IT company, software development, internship, training, remote projects, web development, Rishil Shah">
+  <meta name="author" content="GoSkywave">
+  <title>GoSkywave | Innovative IT Solutions</title>
+  <link rel="icon" type="image/png" href="assets/logo.png?v=8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body>
+  <!-- Intro / Loader -->
+  <div class="page-loader" id="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-mark">
+        <img src="assets/logo.png?v=8" alt="" class="loader-logo-img" width="72" height="72" onload="this.style.display='block';this.nextElementSibling.style.display='none';" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
+        <span class="loader-logo-fallback" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="72" height="72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logoGradLoader" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#4F8CFF"/>
+                <stop offset="1" stop-color="#7C5CFF"/>
+              </linearGradient>
+            </defs>
+            <circle cx="24" cy="24" r="20" stroke="url(#logoGradLoader)" stroke-width="2.5"/>
+            <path d="M10 28c4-2 7-8 14-8s10 6 14 8" stroke="url(#logoGradLoader)" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M12 20c3.5-2 6.5-6 12-6s8.5 4 12 6" stroke="url(#logoGradLoader)" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/>
+            <path d="M28 14l6 2-2 6" stroke="#7CFFCB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="24" cy="24" r="3" fill="url(#logoGradLoader)"/>
+          </svg>
+        </span>
+      </div>
+      <div class="loader-wordmark">Go<span>Skywave</span></div>
+      <div class="loader-tag">Innovate. Build. Grow.</div>
+      <div class="loader-bar"><span class="loader-bar-fill"></span></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="GoSkywave home">
+        <span class="brand-mark">
+          <img src="assets/logo.png?v=8" alt="GoSkywave logo" class="brand-logo-img" width="44" height="44" onload="this.style.display='block';this.nextElementSibling.style.display='none';" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
+          <span class="brand-logo-fallback" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="logoGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#4F8CFF"/>
+                  <stop offset="1" stop-color="#7C5CFF"/>
+                </linearGradient>
+              </defs>
+              <circle cx="24" cy="24" r="20" stroke="url(#logoGrad)" stroke-width="2.5"/>
+              <path d="M10 28c4-2 7-8 14-8s10 6 14 8" stroke="url(#logoGrad)" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M12 20c3.5-2 6.5-6 12-6s8.5 4 12 6" stroke="url(#logoGrad)" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/>
+              <path d="M28 14l6 2-2 6" stroke="#7CFFCB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="24" cy="24" r="3" fill="url(#logoGrad)"/>
+            </svg>
+          </span>
+        </span>
+        <span class="brand-name">Go<span class="accent">Skywave</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#why-us">Why Us</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary btn-small header-cta" href="#contact">Get in Touch</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="eyebrow-line"></span>
+          Your Trusted IT Partner
+        </p>
+        <h1>Building Digital Solutions That <span class="text-gradient">Move You Forward</span></h1>
+        <p class="hero-lead">
+          GoSkywave delivers professional IT services, hands-on internship training, and reliable remote project execution. We turn ideas into impactful digital experiences.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Start a Project</a>
+          <a class="btn btn-outline" href="#services">Explore Services</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Client Focused</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">Remote</span>
+            <span class="stat-label">Work Ready</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">End-to-End</span>
+            <span class="stat-label">IT Solutions</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-card">
+          <div class="visual-card-header">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="visual-title">GoSkywave Solutions</span>
+          </div>
+          <div class="visual-card-body">
+            <div class="code-line"><span class="code-dim">// powering your growth</span></div>
+            <div class="code-line"><span class="code-key">const</span> <span class="code-var">mission</span> = {</div>
+            <div class="code-line indent"><span class="code-prop">innovate</span>: <span class="code-val">true</span>,</div>
+            <div class="code-line indent"><span class="code-prop">deliver</span>: <span class="code-str">"excellence"</span>,</div>
+            <div class="code-line indent"><span class="code-prop">support</span>: <span class="code-str">"24/7"</span></div>
+            <div class="code-line">};</div>
+            <div class="code-line">&nbsp;</div>
+            <div class="code-line"><span class="code-fn">launch</span>(<span class="code-var">mission</span>); <span class="code-cursor">|</span></div>
+          </div>
+          <div class="visual-badges">
+            <span class="pill pill-blue">Web Development</span>
+            <span class="pill pill-purple">Training</span>
+            <span class="pill pill-green">Remote</span>
+          </div>
+        </div>
+        <div class="floating-note note-a">
+          <span class="note-icon">&#10003;</span>
+          <div>
+            <strong>Project Delivered</strong>
+            <small>On time, every time</small>
+          </div>
+        </div>
+        <div class="floating-note note-b">
+          <span class="note-icon purple">&#9733;</span>
+          <div>
+            <strong>Learn &amp; Grow</strong>
+            <small>Internship programs</small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#about" aria-label="Scroll to about section">
+      <span>Scroll</span>
+      <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><path d="M8 4v14m0 0l-5-5m5 5l5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </a>
+  </section>
+
+  <!-- About -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="about-media">
+        <div class="about-image-wrap">
+          <div class="about-graphic">
+            <div class="about-graphic-inner">
+              <img src="assets/logo.png?v=8" alt="GoSkywave logo" class="about-logo-img">
+              <p class="about-graphic-name">GoSkywave</p>
+              <p class="about-graphic-tag">Innovate. Build. Grow.</p>
+            </div>
+          </div>
+          <div class="experience-badge">
+            <span class="exp-icon">&#9889;</span>
+            <span class="exp-text">Driven by<br><strong>Innovation</strong></span>
+          </div>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span>About Us</p>
+        <h2 class="section-title">Empowering Businesses with <span class="text-gradient">Smart Technology</span></h2>
+        <p class="section-lead">
+          GoSkywave is a forward-thinking IT company dedicated to delivering high-quality digital solutions. We specialize in building reliable software, providing real-world internship training, and executing projects remotely with precision and professionalism.
+        </p>
+        <p class="about-text">
+          Our mission is simple: help businesses grow through technology while nurturing the next generation of IT talent. Whether you need a complete project delivered, a skilled remote team, or industry-ready training, GoSkywave is here to make it happen.
+        </p>
+        <div class="about-points">
+          <div class="point">
+            <span class="point-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>Professional &amp; reliable project delivery</span>
+          </div>
+          <div class="point">
+            <span class="point-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>Practical internship &amp; industry training</span>
+          </div>
+          <div class="point">
+            <span class="point-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>Flexible remote collaboration worldwide</span>
+          </div>
+        </div>
+        <a class="btn btn-primary" href="#contact">Let's Work Together</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-heading center">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Our Services<span class="eyebrow-line"></span></p>
+        <h2 class="section-title">What We <span class="text-gradient">Offer</span></h2>
+        <p class="section-lead">From concept to completion, we provide the services you need to succeed in the digital world.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M8 20h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M8 9l2 2-2 2M12 13h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>IT Projects</h3>
+          <p>We design and develop custom software and web solutions tailored to your business needs, delivered with quality and on time.</p>
+          <ul class="service-list">
+            <li>Web &amp; software development</li>
+            <li>Custom business solutions</li>
+            <li>Modern, scalable technology</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 3L2 8l10 5 10-5-10-5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M6 10.5V14c0 0 2.5 3 6 3s6-3 6-3v-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M20 9v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Internship Training</h3>
+          <p>Gain real-world experience with our practical internship programs designed to build industry-ready skills and confidence.</p>
+          <ul class="service-list">
+            <li>Hands-on project experience</li>
+            <li>Mentorship &amp; skill development</li>
+            <li>Career-focused learning</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M4 12h16M12 4c2.5 2.5 4 5 4 8s-1.5 5.5-4 8c-2.5-2.5-4-5-4-8s1.5-5.5 4-8z" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+          </div>
+          <h3>Remote Services</h3>
+          <p>Work with us from anywhere. We provide flexible remote collaboration for projects, support, and long-term partnerships.</p>
+          <ul class="service-list">
+            <li>Work from anywhere</li>
+            <li>Clear communication &amp; updates</li>
+            <li>Reliable remote delivery</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+          </div>
+          <h3>Technical Support</h3>
+          <p>Get dependable support and guidance to keep your systems running smoothly and your business moving forward.</p>
+          <ul class="service-list">
+            <li>Ongoing assistance</li>
+            <li>Problem-solving mindset</li>
+            <li>Client-first approach</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us / Process -->
+  <section class="section section-alt" id="why-us">
+    <div class="container">
+      <div class="section-heading center">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Why Choose Us<span class="eyebrow-line"></span></p>
+        <h2 class="section-title">A Partner You Can <span class="text-gradient">Rely On</span></h2>
+        <p class="section-lead">We combine technical expertise with a commitment to your success.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-number">01</div>
+          <h3>Professional Approach</h3>
+          <p>We follow clean processes and clear communication to deliver results you can trust.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-number">02</div>
+          <h3>Skilled &amp; Practical</h3>
+          <p>Our work is grounded in real-world problem solving and modern technologies.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-number">03</div>
+          <h3>Remote Friendly</h3>
+          <p>Collaborate seamlessly from anywhere with flexible and transparent remote workflows.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-number">04</div>
+          <h3>Growth Oriented</h3>
+          <p>We don't just build projects &mdash; we help people and businesses grow.</p>
+        </div>
+      </div>
+
+      <div class="cta-banner">
+        <div class="cta-banner-copy">
+          <h3>Have a project in mind?</h3>
+          <p>Let's discuss how GoSkywave can bring your ideas to life.</p>
+        </div>
+        <a class="btn btn-primary" href="#contact">Contact Us Today</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder / Leadership -->
+  <section class="section" id="founder">
+    <div class="container founder-grid">
+      <div class="founder-card">
+        <div class="founder-avatar" aria-hidden="true">
+          <span>RS</span>
+        </div>
+        <div class="founder-card-body">
+          <p class="founder-label">Leadership</p>
+          <h3 class="founder-name">Rishil Shah</h3>
+          <p class="founder-title">Founder &amp; CEO</p>
+          <div class="founder-divider"></div>
+          <p class="founder-quote">"At GoSkywave, we believe in delivering quality, building trust, and creating opportunities through technology."</p>
+          <div class="founder-contacts">
+            <a class="founder-contact-link" href="tel:+918401028073">
+              <span class="fc-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.15 10.81 19.79 19.79 0 01.1 2.14 2 2 0 012.09 0h3a2 2 0 012 1.72c.13 1 .37 1.98.72 2.92a2 2 0 01-.45 2.11L6.09 8a16 16 0 006.91 6.91l1.27-1.27a2 2 0 012.11-.45c.94.35 1.92.59 2.92.72a2 2 0 011.7 2.01z" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <span>+91 84010 28073</span>
+            </a>
+            <a class="founder-contact-link" href="mailto:goskywave@gmail.com">
+              <span class="fc-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.6"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <span>goskywave@gmail.com</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="founder-message">
+        <p class="eyebrow"><span class="eyebrow-line"></span>Message from the Founder</p>
+        <h2 class="section-title">Committed to Quality &amp; <span class="text-gradient">Your Success</span></h2>
+        <p class="section-lead">
+          GoSkywave was founded with a clear vision: to provide dependable IT solutions while creating meaningful learning opportunities for aspiring professionals.
+        </p>
+        <p class="about-text">
+          We take pride in understanding our clients' needs and delivering work that makes a real difference. Whether it's a business project, a remote collaboration, or an internship journey, we bring dedication, transparency, and a passion for technology to everything we do.
+        </p>
+        <div class="signature-block">
+          <div class="signature-mark">Rishil Shah</div>
+          <p class="signature-role">Founder &amp; CEO, GoSkywave</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-heading center">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Contact Us<span class="eyebrow-line"></span></p>
+        <h2 class="section-title">Let's Build Something <span class="text-gradient">Great Together</span></h2>
+        <p class="section-lead">Reach out for projects, internship inquiries, or remote collaboration. We're happy to help.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-info-card">
+            <h3>Get in touch</h3>
+            <p>Have a question or a project idea? Contact us directly or send a message using the form.</p>
+
+            <div class="contact-items">
+              <a class="contact-item" href="tel:+918401028073">
+                <span class="contact-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.15 10.81 19.79 19.79 0 01.1 2.14 2 2 0 012.09 0h3a2 2 0 012 1.72c.13 1 .37 1.98.72 2.92a2 2 0 01-.45 2.11L6.09 8a16 16 0 006.91 6.91l1.27-1.27a2 2 0 012.11-.45c.94.35 1.92.59 2.92.72a2 2 0 011.7 2.01z" stroke="currentColor" stroke-width="1.6"/></svg>
+                </span>
+                <span>
+                  <span class="contact-label">Phone</span>
+                  <span class="contact-value">+91 84010 28073</span>
+                </span>
+              </a>
+
+              <a class="contact-item" href="mailto:goskywave@gmail.com">
+                <span class="contact-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.6"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                </span>
+                <span>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">goskywave@gmail.com</span>
+                </span>
+              </a>
+
+              <div class="contact-item">
+                <span class="contact-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="1.6"/></svg>
+                </span>
+                <span>
+                  <span class="contact-label">Founder &amp; CEO</span>
+                  <span class="contact-value">Rishil Shah</span>
+                </span>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3a15 15 0 014 9 15 15 0 01-4 9 15 15 0 01-4-9 15 15 0 014-9z" stroke="currentColor" stroke-width="1.6"/></svg>
+                </span>
+                <span>
+                  <span class="contact-label">Work Mode</span>
+                  <span class="contact-value">Remote / Worldwide</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-note">
+              <p><strong>Available for:</strong> IT Projects, Internship Training &amp; Remote Collaboration</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contact-form" novalidate autocomplete="off" action="https://formsubmit.co/goskywave@gmail.com" method="POST" target="formsubmit-frame">
+            <input type="hidden" name="_subject" id="form-subject" value="GoSkywave Website Inquiry">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_replyto" id="form-replyto" value="">
+            <input type="hidden" name="_url" id="form-url" value="">
+            <input type="hidden" name="submitted_at" id="form-submitted-at" value="">
+            <input type="hidden" name="source" value="GoSkywave Website">
+            <input type="text" name="_honey" id="form-honey" class="honey-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                  <option value="Project Inquiry">Project Inquiry</option>
+                  <option value="Internship Training">Internship Training</option>
+                  <option value="Remote Collaboration">Remote Collaboration</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your project or inquiry..." required></textarea>
+            </div>
+            <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form-privacy">Details are saved in this browser and sent directly to goskywave@gmail.com. No email app will open.</p>
+          </form>
+          <iframe name="formsubmit-frame" id="formsubmit-frame" class="formsubmit-frame" title="Form submission" tabindex="-1" aria-hidden="true"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="brand-mark">
+            <img src="assets/logo.png?v=8" alt="GoSkywave logo" class="brand-logo-img footer-logo-img" width="40" height="40" onload="this.style.display='block';this.nextElementSibling.style.display='none';" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
+            <span class="brand-logo-fallback" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="34" height="34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="logoGrad2" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#4F8CFF"/>
+                    <stop offset="1" stop-color="#7C5CFF"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="24" cy="24" r="20" stroke="url(#logoGrad2)" stroke-width="2.5"/>
+                <path d="M10 28c4-2 7-8 14-8s10 6 14 8" stroke="url(#logoGrad2)" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M12 20c3.5-2 6.5-6 12-6s8.5 4 12 6" stroke="url(#logoGrad2)" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/>
+                <path d="M28 14l6 2-2 6" stroke="#7CFFCB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="24" cy="24" r="3" fill="url(#logoGrad2)"/>
+              </svg>
+            </span>
+          </span>
+          <span class="brand-name">Go<span class="accent">Skywave</span></span>
+        </div>
+        <p class="footer-tagline">Innovative IT solutions, training, and remote services that help you grow.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><span>IT Projects</span></li>
+          <li><span>Internship Training</span></li>
+          <li><span>Remote Services</span></li>
+          <li><span>Technical Support</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links footer-contact">
+          <li><a href="tel:+918401028073">+91 84010 28073</a></li>
+          <li><a href="mailto:goskywave@gmail.com">goskywave@gmail.com</a></li>
+          <li><span>Founder &amp; CEO: Rishil Shah</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year"></span> GoSkywave. All rights reserved.</p>
+      <p class="footer-credit">Built with care by GoSkywave.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M18 15l-6-6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="js/main.js?v=8"></script>
+</body>
+</html>
